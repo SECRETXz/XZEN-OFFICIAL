@@ -3,7 +3,7 @@
 #  XZEN STUDIO
 **Official Software Hub & Development Group**
 
-![Instagram]([https://shields.io](https://www.instagram.com/xzen.studio))
+![Instagram](https://www.instagram.com/xzen.studio)
 
 </div>
 
