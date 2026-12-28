@@ -1,9 +1,11 @@
 <div align="center">
 
-#  XZEN STUDIO
+# ⚡ XZEN STUDIO
 **Official Software Hub & Development Group**
 
-![Instagram](https://www.instagram.com/xzen.studio)
+![Platform](https://shields.io)
+![Cost](https://shields.io)
+![Ads](https://shields.io)
 
 </div>
 
@@ -17,9 +19,9 @@
 
 ## 📦 Official Software Suite
 
-| Application | Description | Download | Status |
+| Application | Description | Link | Status |
 | :--- | :--- | :--- | :--- |
-| **XZEN Wallpaper** | Lightweight live wallpaper engine with ultra-low RAM/CPU usage and zero ads. | [![Download]([https://shields.io)](https://github.com](https://github.com/SECRETXz/xzen-wallpaper/releases)) | 🟢 **Active** |
+| **XZEN Wallpaper** | Lightweight live wallpaper engine with ultra-low RAM/CPU usage and zero ads. | [![Instagram](https://shields.io)](https://www.instagram.com/xzen.studio) | 🟢 **Active** |
 | **XZEN Browser** | Minimalist, single-window web browser designed for low memory consumption. | *Coming Soon* | 🟡 **In Dev** |
 | **XZEN MP3** | Fast, clean, and distraction-free offline audio player. | *Coming Soon* | 🟡 **In Dev** |
 | **XZEN AutoClick** | Precision auto-clicker utility with customizable intervals and hotkeys. | *Coming Soon* | 🟡 **In Dev** |
@@ -40,4 +42,4 @@
 
 * **Bug Reports & Suggestions:** Please open an **Issue** inside the specific application's repository.
 * **Official Lead Developer:** [@SECRETXz](https://github.com)
-* **Website:** `xzen.studio`
+* **Instagram:** [@xzen.studio](https://www.instagram.com/xzen.studio)
