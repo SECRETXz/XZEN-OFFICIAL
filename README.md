@@ -1,34 +1,45 @@
-🏛️ About XZEN STUDIO
+<div align="center">
 
-XZEN STUDIO (by SECRETXz) is an independent, non-profit development group dedicated to building fast and minimal desktop tools. We believe essential software should never slow down your PC, consume excessive RAM, or clutter your workspace with advertisements.
+# ⚡ XZEN STUDIO
+**Official Software Hub & Development Group**
 
-📦 Official Software Suite
+![Platform](https://shields.io)
+![Cost](https://shields.io)
+![Ads](https://shields.io)
 
+</div>
 
-Application	Description	Download	Status
-XZEN Wallpaper
-	Lightweight live wallpaper engine with ultra-low RAM/CPU usage and zero ads.		🟢 Active
-XZEN Browser
-	Minimalist, single-window web browser designed for low memory consumption.	Coming Soon	🟡 In Dev
-XZEN MP3
-	Fast, clean, and distraction-free offline audio player.	Coming Soon	🟡 In Dev
-XZEN AutoClick
-	Precision auto-clicker utility with customizable intervals and hotkeys.	Coming Soon	🟡 In Dev
-XZEN Sound
-	Quick system audio controller and sound management tool.	Coming Soon	🟡 In Dev
-XZEN CheckPC
-	Lightweight hardware monitor and system diagnostics utility.	Coming Soon	🟡 In Dev
+---
 
-📦 Official Software Suiteส่งออกไปที่ชีต
+## 🏛️ About XZEN STUDIO
 
-🎯 Core Philosophy
+**XZEN STUDIO** (by **SECRETXz**) is an independent, non-profit development group dedicated to building fast and minimal desktop tools. We believe essential software should never slow down your PC, consume excessive RAM, or clutter your workspace with advertisements.
 
-• ⚡ Ultra-Lightweight: Engineered for peak performance with minimal background resource usage.
-• 🛡️ 100% Free & Ad-Free: No subscriptions, no hidden paywalls, and no intrusive ads.
-• ✨ Clean & Intuitive: Modern, straightforward interfaces built for effortless everyday use.
+---
 
-🛠️ Support & Feedback
+## 📦 Official Software Suite
 
-• Bug Reports & Suggestions: Please open an Issue inside the specific application's repository.
-• Official Lead Developer: @SECRETXz
-• Website: xzen.studio
+| Application | Description | Download | Status |
+| :--- | :--- | :--- | :--- |
+| **XZEN Wallpaper** | Lightweight live wallpaper engine with ultra-low RAM/CPU usage and zero ads. | [![Download](https://shields.io)](https://github.com) | 🟢 **Active** |
+| **XZEN Browser** | Minimalist, single-window web browser designed for low memory consumption. | *Coming Soon* | 🟡 **In Dev** |
+| **XZEN MP3** | Fast, clean, and distraction-free offline audio player. | *Coming Soon* | 🟡 **In Dev** |
+| **XZEN AutoClick** | Precision auto-clicker utility with customizable intervals and hotkeys. | *Coming Soon* | 🟡 **In Dev** |
+| **XZEN Sound** | Quick system audio controller and sound management tool. | *Coming Soon* | 🟡 **In Dev** |
+| **XZEN CheckPC** | Lightweight hardware monitor and system diagnostics utility. | *Coming Soon* | 🟡 **In Dev** |
+
+---
+
+## 🎯 Core Philosophy
+
+* **⚡ Ultra-Lightweight:** Engineered for peak performance with minimal background resource usage.
+* **🛡️ 100% Free & Ad-Free:** No subscriptions, no hidden paywalls, and no intrusive ads.
+* **✨ Clean & Intuitive:** Modern, straightforward interfaces built for effortless everyday use.
+
+---
+
+## 🛠️ Support & Feedback
+
+* **Bug Reports & Suggestions:** Please open an **Issue** inside the specific application's repository.
+* **Official Lead Developer:** [@SECRETXz](https://github.com)
+* **Website:** `xzen.studio`
