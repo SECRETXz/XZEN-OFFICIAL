@@ -3,8 +3,6 @@
 #  XZEN STUDIO
 **Official Software Hub & Development Group**
 
-`Platform: Windows 10 / 11` • `Cost: 100% Free` • `Ads: Zero Ads`
-
 </div>
 
 ---
