@@ -3,10 +3,7 @@
 # ⚡ XZEN STUDIO
 **Official Software Hub & Development Group**
 
-![Platform](https://shields.io)
-![Cost](https://shields.io)
-![Ads](https://shields.io)
-[![Instagram](https://shields.io)](https://instagram.com)
+[![Instagram](https://shields.io)](https://www.instagram.com/xzen.studio)
 
 </div>
 
