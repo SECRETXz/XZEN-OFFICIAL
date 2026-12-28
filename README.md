@@ -1,18 +1,34 @@
-👋 Welcome to XZEN STUDIO
+🏛️ About XZEN STUDIO
 
-XZEN STUDIO is a non-profit software development group dedicated to creating lightweight, clean, and ad-free desktop utilities for Windows.
+XZEN STUDIO (by SECRETXz) is an independent, non-profit development group dedicated to building fast and minimal desktop tools. We believe essential software should never slow down your PC, consume excessive RAM, or clutter your workspace with advertisements.
 
-🚀 Featured Projects
+📦 Official Software Suite
 
-• XZEN Wallpaper — A lightweight live wallpaper engine for Windows with zero ads and low resource usage.
 
-💡 Our Philosophy
+Application	Description	Download	Status
+XZEN Wallpaper
+	Lightweight live wallpaper engine with ultra-low RAM/CPU usage and zero ads.		🟢 Active
+XZEN Browser
+	Minimalist, single-window web browser designed for low memory consumption.	Coming Soon	🟡 In Dev
+XZEN MP3
+	Fast, clean, and distraction-free offline audio player.	Coming Soon	🟡 In Dev
+XZEN AutoClick
+	Precision auto-clicker utility with customizable intervals and hotkeys.	Coming Soon	🟡 In Dev
+XZEN Sound
+	Quick system audio controller and sound management tool.	Coming Soon	🟡 In Dev
+XZEN CheckPC
+	Lightweight hardware monitor and system diagnostics utility.	Coming Soon	🟡 In Dev
 
-• Lightweight & Fast: Built with performance and low system resource consumption in mind.
-• 100% Free & Ad-Free: No hidden paywalls, no intrusive ads, just pure functionality.
-• User-Focused: Simple interfaces designed for everyday use.
+📦 Official Software Suiteส่งออกไปที่ชีต
 
-📫 Connect with Us
+🎯 Core Philosophy
 
-• Website / Social: xzen.studio
-• GitHub: @SECRETXz
+• ⚡ Ultra-Lightweight: Engineered for peak performance with minimal background resource usage.
+• 🛡️ 100% Free & Ad-Free: No subscriptions, no hidden paywalls, and no intrusive ads.
+• ✨ Clean & Intuitive: Modern, straightforward interfaces built for effortless everyday use.
+
+🛠️ Support & Feedback
+
+• Bug Reports & Suggestions: Please open an Issue inside the specific application's repository.
+• Official Lead Developer: @SECRETXz
+• Website: xzen.studio
