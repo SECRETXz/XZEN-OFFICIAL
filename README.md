@@ -1,15 +1,15 @@
 <div align="center">
 
-# ⚡ XZEN STUDIO
+#  XZEN STUDIO
 **Official Software Hub & Development Group**
 
-[![Instagram](https://shields.io)](https://www.instagram.com/xzen.studio)
+[![Instagram](https://www.instagram.com/xzen.studio)
 
 </div>
 
 ---
 
-## 🏛️ About XZEN STUDIO
+##  About XZEN STUDIO
 
 **XZEN STUDIO** (by **SECRETXz**) is an independent, non-profit development group dedicated to building fast and minimal desktop tools. We believe essential software should never slow down your PC, consume excessive RAM, or clutter your workspace with advertisements.
 
